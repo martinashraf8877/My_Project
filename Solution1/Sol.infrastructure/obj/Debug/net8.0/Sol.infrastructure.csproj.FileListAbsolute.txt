@@ -1,0 +1,17 @@
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\bin\Debug\net8.0\Sol.infrastructure.deps.json
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\bin\Debug\net8.0\Sol.infrastructure.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\bin\Debug\net8.0\Sol.infrastructure.pdb
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\bin\Debug\net8.0\Sol.core.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\bin\Debug\net8.0\Sol.core.pdb
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infr.48980379.Up2Date
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\refint\Sol.infrastructure.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.pdb
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\ref\Sol.infrastructure.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\bin\Debug\net8.0\Sol.infrastructure.runtimeconfig.json
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.infrastructure\obj\Debug\net8.0\Sol.infrastructure.genruntimeconfig.cache

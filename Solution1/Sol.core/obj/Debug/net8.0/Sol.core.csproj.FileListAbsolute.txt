@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\bin\Debug\net8.0\Sol.core.deps.json
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\bin\Debug\net8.0\Sol.core.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\bin\Debug\net8.0\Sol.core.pdb
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\refint\Sol.core.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.pdb
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\ref\Sol.core.dll
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\bin\Debug\net8.0\Sol.core.runtimeconfig.json
+C:\Users\DELL\Desktop\Mypro\Solution1\Sol.core\obj\Debug\net8.0\Sol.core.genruntimeconfig.cache
